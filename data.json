@@ -1,0 +1,54 @@
+{
+  "about": {
+    "name": "Guren Dev",
+    "image": "gur.jpg",
+    "bio": "Nature-inspired Full-stack Web Developer who loves building sustainable, elegant, and responsive web experiences. My goal is to code like the forest—strong roots, adaptable branches, and steady growth 🌿"
+  },
+
+  "work": [
+    {
+      "title": "Full-Stack Developer | GreenCode Studios",
+      "date": "Feb 2023 - Present",
+      "description": "Developed eco-friendly digital tools using Node.js and React, focusing on performance, accessibility, and design harmony."
+    },
+    {
+      "title": "Junior Developer | Forest Systems",
+      "date": "Jul 2021 - Jan 2023",
+      "description": "Assisted in backend optimization and crafted intuitive front-end interfaces inspired by natural design principles."
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "school": "Forestview University",
+      "year": "2022 - 2025",
+      "details": "Specialized in full-stack development and software sustainability practices."
+    }
+  ],
+
+  "skills": [
+    { "name": "Frontend", "tools": "HTML, CSS, JavaScript, React", "level": "90%" },
+    { "name": "Backend", "tools": "Node.js, Python, SQL, MongoDB", "level": "85%" },
+    { "name": "Tools", "tools": "Git, Docker, VSCode, Figma", "level": "80%" }
+  ],
+
+  "certifications": [
+    "Full-Stack Web Development - Coursera",
+    "JavaScript Mastery - Udemy",
+    "React & Redux Advanced - Codecademy"
+  ],
+
+  "repositories": [
+    {
+      "name": "Eco Web Dashboard",
+      "description": "A sustainability-focused analytics dashboard built with React and Node.js.",
+      "url": "https://github.com/guren-dev/eco-dashboard"
+    },
+    {
+      "name": "Forest UI Kit",
+      "description": "A lightweight UI kit inspired by natural design patterns.",
+      "url": "https://github.com/guren-dev/forest-ui"
+    }
+  ]
+}
